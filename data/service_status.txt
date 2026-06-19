@@ -1,0 +1,13 @@
+Service Status and Incident Guide
+
+Service Outage:
+If customers report downtime or degraded performance, check the service status page first.
+
+Recommended response:
+1. Confirm whether there is an active incident.
+2. Share the current known impact.
+3. Avoid giving an exact fix time unless confirmed.
+4. Ask the customer for affected region, timestamp, and error details.
+
+Incident Escalation:
+Production outage, SLA concern, or major business impact must be escalated to the incident response team.

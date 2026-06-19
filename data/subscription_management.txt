@@ -1,0 +1,13 @@
+Subscription Management Guide
+
+Plan Upgrade:
+Customers can upgrade their plan from Account Settings > Billing > Change Plan. The new plan becomes active immediately.
+
+Plan Downgrade:
+Customers can downgrade their plan from Account Settings > Billing > Change Plan. The downgrade usually takes effect at the start of the next billing cycle.
+
+Trial Expiration:
+When a free trial expires, the customer must add a valid payment method to continue using premium features.
+
+Team Seat Management:
+Team admins can add or remove seats from Account Settings > Team > Members.

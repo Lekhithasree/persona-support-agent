@@ -1,0 +1,24 @@
+Billing Policy and Refund Support Guide
+
+Duplicate Charges:
+If a customer reports duplicate charges, support must verify the transaction history before promising a refund. Duplicate payment issues must be escalated to the billing team.
+
+Refund Requests:
+Refunds are reviewed by the billing team. Standard review time is 3 to 5 business days. Support agents should not guarantee approval.
+
+Failed Payments:
+If a payment fails, ask the customer to check:
+1. Card expiration date
+2. Billing address
+3. Bank restrictions
+4. Available balance
+5. Payment method status
+
+Subscription Cancellation:
+Customers can cancel their subscription from Account Settings > Billing > Cancel Plan. Access remains active until the end of the current billing cycle.
+
+Invoice Download:
+Customers can download invoices from Account Settings > Billing > Invoice History.
+
+Escalation Rule:
+Any refund demand, duplicate charge complaint, legal concern, or account ownership change must be escalated to a human billing specialist.

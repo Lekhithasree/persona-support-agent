@@ -1,0 +1,14 @@
+Email Notification Support Guide
+
+Missing Emails:
+If customers are not receiving emails, ask them to check spam, junk, and promotions folders.
+
+Steps:
+1. Confirm the email address is correct.
+2. Check spam or junk folder.
+3. Whitelist support email domain.
+4. Wait up to 10 minutes.
+5. Request the email again.
+
+Email Preference:
+Customers can manage notification preferences from Account Settings > Notifications.
